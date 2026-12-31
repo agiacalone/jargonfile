@@ -35,20 +35,17 @@ XSLDIR    = docbook-xsl-1.62.4
 SOURCES   = $(HTMLFILES) graphics $(MISC) $(XSLFILES) $(LEXIFILES) \
 		$(ELISP) $(XSLDIR)
 
-all: html/index.html chaff.html jargon.txt jargon-$(VERSION).tar.gz jargsrc.tar.gz
+all: html chaff.html jargon.txt jargon-$(VERSION).tar.gz jargsrc.tar.gz
 	pagemaker
 
 release: all
 	cp jargon.txt oldversions/jarg`echo $(VERSION) | tr -d '.'`.txt
 	upload $(HTMLFILES) chaff.html changes.html
 
-html/index.html: jargon-web.xml $(XSLFILES)
-	if [ ! -d html ]; then mkdir html; fi; cp -f jargon.css html;
-	if [ ! -d html/graphics ]; then cp -r graphics html; fi
-	time xmlto -o html -x jargon-chunk.xsl xhtml jargon-web.xml
-	# These kluges should be replaced by stylesheet stuff
-	./replace 'jargon.css' '../jargon.css' html/*/*
-	./replace 'src="graphics' 'src="../graphics' html/*/*
+# Build the web pages into ../html.  Needs only Python 3 and xsltproc.
+.PHONY: html
+html:
+	python3 build.py
 
 # One big file.  Not presently shipped, as the internationalization is hosed.
 jargon.html: jargon-web.xml $(XSLFILES)
