@@ -169,7 +169,7 @@ And the miscellaneous illos:
 
 <book>
 <title>The Jargon File</title>
-<subtitle>(version &version;)</subtitle>
+<subtitle>Community Edition</subtitle>
 
 <?if condition="book"?>
 <bookinfo id='bookinfo'>
@@ -230,9 +230,13 @@ Prize.</para>
 <para>This is the Jargon File, a comprehensive compendium of hacker slang
 illuminating many aspects of hackish tradition, folklore, and humor.</para>
 
-<para>This document (the Jargon File) is in the public domain, to be freely
-used, shared, and modified.  There are (by intention) no legal restraints on
-what you can do with it, but there are traditions about its proper use to
+<para>The original Jargon File, through version 4.4.7, is in the public
+domain, to be freely used, shared, and modified.  Changes and additions made in
+this Community Edition are licensed under <ulink
+url='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</ulink>:
+credit the Community Edition, and share adapted versions under the same
+license.  There are (by intention) no legal restraints on what you can do with
+the original, but there are traditions about its proper use to
 which many hackers are quite strongly attached.  Please extend the courtesy of
 proper citation when you quote the File, ideally with a version number, as it
 will change and grow over time.  (Examples of appropriate citation form:
@@ -258,8 +262,8 @@ of the File but its spirit as well.</para>
 
 <para>All contributions and suggestions about this file sent to a volunteer
 editor are gratefully received and will be regarded, unless otherwise
-labelled, as freely given donations for possible use as part of this
-public-domain file.</para>
+labelled, as freely given for possible use in the Community Edition under CC
+BY-SA 4.0.</para>
 
 <para>From time to time a snapshot of this file has been polished, edited, and
 formatted for commercial publication with the cooperation of the volunteer
@@ -3439,7 +3443,7 @@ References to actual usage via URLs and/or Google pointers are particularly
 welcomed.</para>
 
 <para>All contributions and suggestions about the Jargon File will be
-considered donations to be placed in the public domain as part of this File,
+considered freely given for use in the Community Edition under CC BY-SA 4.0,
 and may be used in subsequent paper editions.  Submissions may be edited for
 accuracy, clarity and concision.</para>
 
@@ -26546,7 +26550,6 @@ default:
        <link linkend='crunchly73-05-20'>73-05-20</link>.)</para>
      </caption>
    </mediaobject>
-<?fi?>
 </glossdef>
 </glossentry>
 
