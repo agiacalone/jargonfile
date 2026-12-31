@@ -66,6 +66,12 @@ set       toc,title
   <xsl:apply-imports/>
 </xsl:template>
 
+<!-- Tell phones to use their real width, so the mobile styles apply -->
+<xsl:template name="user.head.content">
+  <xsl:param name="node" select="."/>
+  <meta xmlns="http://www.w3.org/1999/xhtml" name="viewport" content="width=device-width, initial-scale=1"/>
+</xsl:template>
+
 <!-- Unsuppress bibliography abstracts -->
 <xsl:template match="abstract" mode="bibliography.mode">
   <xsl:apply-templates/>

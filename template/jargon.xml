@@ -6,7 +6,6 @@
 <!ENTITY endellipsis   '....'>
 <!ENTITY version      '4.4.7'>
 <!ENTITY date         '29 Dec 2003'>
-<!ENTITY jargonmail   'esr@thyrsus.com'>
 <!ENTITY esrhome      'http://www.catb.org/~esr'>
 <!ENTITY jargonurl    '&esrhome;/jargon/'>
 <!ENTITY names SYSTEM "names.xml">
@@ -249,10 +248,12 @@ maintaining the File and been recognized by the net at large as editors of it.
 Editorial responsibilities include: to collate contributions and suggestions
 from others; to seek out corroborating information; to cross-reference related
 entries; to keep the file in a consistent format; and to announce and
-distribute updated versions periodically.  Current volunteer editors
-include:</para>
+distribute updated versions periodically.  The current editor of
+this Community Edition is:</para>
 
-<para>Eric Raymond <email>&jargonmail;</email></para>
+<para>Anthony Giacalone <email>anthonyg@sdf.org</email></para>
+
+<para>Eric S. Raymond edited the File through version 4.4.7.</para>
 
 <para>Although there is no requirement that you do so, it is considered good
 form to check with an editor before quoting the File in a published work or
@@ -1227,8 +1228,10 @@ Mac enthusiasts, and even the IBM mainframe world.</para>
 with assistance from Guy L. Steele Jr. <email>gls@think.com</email>; these are
 the persons primarily reflected in the File's editorial &lsquo;we&rsquo;,
 though we take pleasure in acknowledging the special contribution of the other
-coauthors of Steele-1983.  Please email all additions, corrections, and
-correspondence relating to the Jargon File to Eric.</para>
+coauthors of Steele-1983.  (That was the arrangement through version 4.4.7.
+Please send additions and corrections for this Community Edition to <ulink
+url='https://github.com/agiacalone/jargonfile/issues'>its issue
+tracker</ulink>.)</para>
 
 <para>(Warning: other email addresses and URLs appear in this file
 <emphasis>but are not guaranteed to be correct</emphasis> after date of
@@ -3451,7 +3454,10 @@ accuracy, clarity and concision.</para>
 covered.  There are doubtless rich veins of jargon yet untapped in the
 scientific computing, graphics, and networking hacker communities; also in
 numerical analysis, computer architectures and VLSI design, language design,
-and many other related fields.  Send us your jargon!</para>
+and many other related fields.  Send us your jargon!  To submit an entry or a
+correction, open an issue at <ulink
+url='https://github.com/agiacalone/jargonfile/issues'>the project's issue
+tracker</ulink>.</para>
 
 <para>We are <emphasis>not</emphasis> interested in straight technical terms
 explained by textbooks or technical dictionaries unless an entry illuminates
