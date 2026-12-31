@@ -1,65 +1,29 @@
-/* Jargon File stylesheet */
+/* Jargon File stylesheet
+ *
+ * This is the master copy. template/build.py copies it to the site.
+ *
+ * It sets no colors, on purpose: the reader's browser decides, and the
+ * color-scheme line makes the browser defaults follow the reader's light or
+ * dark setting.
+ */
 
-/* background image for all jargon pages */
-
-/* 
- * Edit by agiacalone:
- * removed the background image to give a simpler, more modern
- * look to the jargon file pages. I also prefer dark modes,
- * so the css file has been altered to have dark background
- * on light text.
- */   
-
-body {
-        /* background-image: url(graphics/linen2d.jpg); */
-        background-color: #1D2127;
-        color: #CFD9E4;
+:root {
+        color-scheme: light dark;
 }
 
-/* default colors used by Mozilla, Galeon, and IE */
-a {
-        color: #CFD9E4;
-        background-color: #1D2127;
-}
-
-a:link {
-        color: #6599EE;
-}
-
-a:visited {
-        color: #A697E9;
-}
-
-a:link:active {
-        color: #E3776C;
-}
-
-h1 {
+h1, h2, h3 {
         font-family: 'Courier New', Courier;
-        /* color: #487C41; */
-        text-align: center; 
-}
-
-h2 {
-        font-family: 'Courier New', Courier;
-        /* color: #487C41; */
-        text-align: center;
-}
-
-h3 {
-        font-family: 'Courier New', Courier;
-        /* color: #487C41; */
         text-align: center;
 }
 
 /* for the jargon file itself */
 div.caption {
-        text-align: center; 
+        text-align: center;
         font-weight: bold;
 }
 
 p.c2 {
-        font-weight: bold
+        font-weight: bold;
 }
 
 .mediaobject {
