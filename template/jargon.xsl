@@ -2,7 +2,7 @@
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
                 version="1.0">
 
-<xsl:import href="docbook-xsl-1.61.0/xhtml/docbook.xsl"/>
+<xsl:import href="docbook-xsl-1.62.4/xhtml/docbook.xsl"/>
 
 <xsl:param name="navig.graphics" select="0"/>
 <xsl:param name="navig.graphics.path">../graphics/</xsl:param>
@@ -10,7 +10,7 @@
 
 <xsl:param name="make.valid.html" select="1"/>
 <xsl:param name="html.cleanup" select="1"/>
-<xsl:param name="shade.verbatim" select="1"/>
+<xsl:param name="shade.verbatim" select="0"/>
 
 <xsl:param name="glossterm.auto.link" select="1"/>
 <xsl:param name="generate.section.toc.level" select="1"/>
@@ -24,7 +24,8 @@
 <xsl:param name="html.stylesheet">jargon.css</xsl:param>
 <xsl:param name="css.decoration">1</xsl:param>
 
-<xsl:param name="suppress.glossary.titlepage" select="0"/>
+<!-- Despite its name, 1 prints the title and the full list of entries. -->
+<xsl:param name="suppress.glossary.titlepage" select="1"/>
 <xsl:param name="suppress.glossdev.contents" select="1"/>
 
 <!-- suppress lists of figures, tables, examples, and equations -->

@@ -3,10 +3,10 @@
                 version="1.0">
 
 <xsl:import href="jargon-chunk-base.xsl"/>
-<xsl:import href="docbook-xsl-1.61.0/xhtml/chunk-common.xsl"/>
-<xsl:include href="docbook-xsl-1.61.0/xhtml/manifest.xsl"/>
-
-<xsl:include href="docbook-xsl-1.61.0/xhtml/chunk-code.xsl"/>
+<!-- Imported, not included: the templates below override some of these. -->
+<xsl:import href="docbook-xsl-1.62.4/xhtml/chunk-code.xsl"/>
+<xsl:import href="docbook-xsl-1.62.4/xhtml/chunk-common.xsl"/>
+<xsl:include href="docbook-xsl-1.62.4/xhtml/manifest.xsl"/>
 
 <xsl:template name="chunk">
   <xsl:param name="node" select="."/>
